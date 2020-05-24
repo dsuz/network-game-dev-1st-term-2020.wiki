@@ -1,1 +1,2 @@
-Welcome to the network-game-dev-1st-term-2020 wiki!
+- 第１ターム
+  - [[1st-term-1st-week]] Photon をセットアップして実行する
