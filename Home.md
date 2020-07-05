@@ -2,3 +2,4 @@
   - [[1st-term-1st-week]] - Photon をセットアップして実行する
   - [[1st-term-2nd-week]] - Standalone で動くものをネットワークに対応させる（Transform と Animator を同期する）
   - [[1st-term-3rd-week]] - Rigidbody を同期する
+  - [[1st-term-4th-week]] - ActorNumber を使う
