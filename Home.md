@@ -3,4 +3,4 @@
   - [[1st-term-2nd-week]] - Standalone で動くものをネットワークに対応させる（Transform と Animator を同期する）
   - [[1st-term-3rd-week]] - Rigidbody を同期する
   - [[1st-term-4th-week]] - ActorNumber を使う
-　- [[1st-term-4th-week]] - RPC(PunRPC) を使ってリモートの関数を呼び出す
+  - [[1st-term-4th-week]] - RPC(PunRPC) を使ってリモートの関数を呼び出す
