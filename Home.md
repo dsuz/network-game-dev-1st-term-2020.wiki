@@ -5,3 +5,6 @@
   - [[1st-term-4th-week]] - ActorNumber を使う
   - [[1st-term-5th-week]] - RPC(PunRPC) を使ってリモートの関数を呼び出す
   - [[1st-term-6th-week]] - Event を使って他のクライアントに通知する
+
+- 第２ターム
+  - [[2nd-term-1st-week]] - サンプルの追加
